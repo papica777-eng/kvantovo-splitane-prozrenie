@@ -1,75 +1,509 @@
 {
- "meta": {
-  "archive": "PARALLEL REALITY · BOOK III — QUANTUM ENTANGLEMENT: EPIPHANY",
-  "sealed_at": "2026-12-26T12:00:00Z",
-  "total_files": 27,
-  "total_mb": 23.18,
-  "aiAvailable": false
- },
- "manifestoMarkdown": "Billions of isolated records can look like meaningless noise until you place them inside a single coordinate system. At that moment coincidence disappears and pure geometry emerges — a living pyramid of public registries, signatures, fiscal flows, and court assignments linked like particles in quantum entanglement.\n\nThis volume does not deal in rumors, speculation, or political slogans. Every figure, every company identifier, every audit reference, and every statistical correlation is extracted directly from publicly accessible state registries of the Republic of Bulgaria and Eurostat, cryptographically sealed with SHA-256 checksums, and independently archived at CERN Zenodo (DOI: 10.5281/zenodo.25386538).\n\nLegal Passport and Presumption of Innocence: Every individual, institution, and company referenced in this documentary array enjoys the full protection of the constitutional presumption of innocence under Article 31(3) of the Constitution of the Republic of Bulgaria and Article 6(2) of the European Convention on Human Rights. Statistical outliers, concentration indicators, and cross-registry links do not constitute a verdict or an accusation of wrongdoing; they are verifiable mathematical facts of public interest protected under Articles 39–41 of the Constitution, Article 10 ECHR, and Article 147(2) of the Bulgarian Penal Code.\n\nIn strict compliance with GDPR and national data-protection law, this edition contains zero personal ID numbers, zero passport or card numbers, zero private IBANs, zero residential addresses, and zero personal telephone numbers. Every reader may independently verify the underlying public graphs live at nasvetlo.website and explore the full series at parallelrealitybook.com.",
- "chapters": {
-  "prologue": {
-   "id": "prologue",
-   "markdown": "Viewed one headline at a time, public life appears chaotic. A contract here, an annex there, an audit report paused on its way to court, a case assignment that looks like a mere statistical rarity. In isolation, every event has a convenient explanation.\n\nThe picture shifts only when you stop reading headlines and start reading raw registries simultaneously. Before your eyes sits not a pile of unrelated stories, but a single interlocking architecture.\n\nThe frozen evidentiary array behind this edition seals twenty-seven verified files totaling 23.18 megabytes across fifteen independent public state radars. Behind them stand 3,288,453 unique court cases across 182 courts, 206,907 public procurement contracts, and 2,269 official audit reports issued by the Public Financial Inspection Agency.\n\nNot a single number is guessed. This is the mirror the state itself built through its open datasets. The only difference is that for the first time those datasets are joined together and measured with deterministic code, leaving zero room for subjective distortion.\n\nThat is what we call quantum entanglement inside an institutional system. When the same entity, contract pattern, or control anomaly surfaces simultaneously across five or six independent registries, coincidence loses its explanatory power. In the pages that follow we ascend the pyramid floor by floor — from the gateway of power, through procurement geometry and the map of all twenty-eight regions, to the statistical mirror of the judiciary and its price upon living citizens.",
-   "source": "manuscript",
-   "wordCount": "236",
-   "updatedAt": "2026-12-26T12:00:00Z"
+  "meta": {
+    "archive": "PARALLEL REALITY · BOOK III — QUANTUM ENTANGLEMENT: EPIPHANY",
+    "sealed_at": "2026-12-26T14:55:00Z",
+    "total_files": 27,
+    "total_mb": 23.18,
+    "aiAvailable": false
   },
-  "ch-01": {
-   "id": "ch-01",
-   "markdown": "Every pyramid has an entrance. In public registries that entrance appears where asset-and-interest declarations intersect with corporate ownership and unregistered joint ventures.\n\nThe first analytical layer cross-references 571 public officials who submitted mandatory declarations. In 53 instances the deterministic engine identifies a direct match within the official's own institution involving declared participations, contracts, or linked entities. These are objectively verifiable entries placed into the public record by the declarants themselves.\n\nThe deeper layer emerges where standard searches break down inside nested legal structures. Parsing 3,035 XML declarations filed before the Anti-Corruption Commission uncovered 26 newly documented links invisible to isolated name queries. Simultaneously, 16 beneficial-ownership chains and 338 unregistered civil-law consortia contain 76 politically linked individuals.\n\nThe total value of public contracts routed through those 338 consortia reaches 1.916 billion euros. Such vehicles matter to public auditing for a purely structural reason: unlike standard corporations, temporary consortia frequently slow down automated beneficial-ownership verification.\n\nThe takeaway of the first link is stark and mathematical. Whenever public registries do not speak to each other automatically, a blind spot opens between conflict-of-interest filings and actual cash flows. Readers can inspect the live graph directly on nasvetlo.website.",
-   "source": "manuscript",
-   "wordCount": "193",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "ch-02": {
-   "id": "ch-02",
-   "markdown": "The second floor of the pyramid is measurable to the last euro cent. A dataset of 206,907 public procurement contracts lets us see not one tender at a time, but the full geometry of how public money is distributed nationwide.\n\nAt the top sit the largest 500 contractors, capturing 30.00 billion euros in direct awards plus another 11.85 billion euros through consortia and joint ventures. One of the clearest empirical indicators of competitive health is the share of tenders receiving only a single bid. In this upper tier, 41.30 percent of contracts — totaling 12.38 billion euros — were awarded with exactly one bidder.\n\nA second structural metric tracks post-award price growth. Cross-checking contract amendments flags 6,178 contracts whose annexes add 1.29 billion euros above the originally awarded value.\n\nAlongside those two axes, the deterministic scanner isolates four additional risk patterns: 30 newly formed companies winning 770.58 million euros shortly after incorporation; 1,776 non-pharmaceutical clusters of repeated orders clustered near statutory thresholds totaling 214.34 million euros; 430 bidder rotation rings; and 661 high-specificity technical specifications worth 240.73 million euros.\n\nAny individual contract can have a legitimate commercial or technical explanation such as urgency, proprietary equipment, or a narrow market. Yet when hundreds of such indicators repeat systematically across the same sectors, they draw a reproducible risk map that the public has every right to inspect in daylight.",
-   "source": "manuscript",
-   "wordCount": "227",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "ch-03": {
-   "id": "ch-03",
-   "markdown": "An honest national analysis must never blur distinct administrative territories. During the independent audit of our evidentiary array, a classic statistical trap present in raw national tables was detected and corrected: conflating Sofia-city with Sofia-oblast under the single label 'Sofia'. In our final matrix the two regions are strictly separated — Sofia-city with one metropolitan municipality and Sofia-oblast with twenty-two municipalities.\n\nThe resulting map achieves complete national coverage: 28 out of 28 oblasts and 265 out of 265 municipalities. Each oblast receives a composite score combining procurement volume, single-bid intensity, inspection referrals, and judicial assignment anomalies.\n\nFive regions top the composite index: Pleven at 89.5, Plovdiv at 86.0, Sofia-city at 85.0, Vratsa at 77.5, and Sofia-oblast at 76.0. These scores do not pass judgment on local residents or staff as a whole; they simply quantify the density of fiscal flows and documented statistical signals within each territory.\n\nSeparately, the matrix audits 50 central and specialized administrations, 15 of which rank in the lowest transparency tier for machine-readable primary data. Once citizens can compare their own municipality against all other 264 using uniform indicators, civic debate moves from emotion to verifiable evidence.",
-   "source": "manuscript",
-   "wordCount": "191",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "ch-04": {
-   "id": "ch-04",
-   "markdown": "Every complex system relies on control gateways — institutions charged with verifying compliance with the rules. In this evidentiary array that floor draws on public records from the Public Financial Inspection Agency (ADFI), the Commission for Protection of Competition (CPC), and the Supreme Administrative Court.\n\nOut of 2,269 publicly archived ADFI audit reports, exactly 290 — or 12.80 percent — were referred to the Prosecutor's Office for further review. Parsing the unique two-letter regional code embedded inside each dossier ID successfully mapped 408 out of 410 regional records, including 100 percent of all prosecutorial referrals. The cumulative value of public procurement linked to these audited portfolios reaches 12.15 billion euros.\n\nA second critical gateway mechanism involves preliminary enforcement rulings under Article 205 of the Public Procurement Act alongside rapid administrative court decisions. When appeals proceed while a contract is already being executed, the practical space for preventive correction shrinks dramatically.\n\nAdditional scanners on this floor flag 16 corporate continuity chains where operations or resources migrate across sequential legal entities, plus 302 high-risk EU-funded contracts worth 1.58 billion euros falling below automated EPPO thresholds. None of these flags proves intent, but together they pinpoint exactly where public funds demand automated, independent oversight.",
-   "source": "manuscript",
-   "wordCount": "201",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "ch-05": {
-   "id": "ch-05",
-   "markdown": "The most sensitive cornerstone of any rule-of-law state is the random assignment of court cases. It guarantees that a judge is chosen by mathematical probability rather than by desired outcome.\n\nFor that reason the fifth radar in our pyramid is the most rigorously verified. The dataset covers 3,288,453 unique cases from the Unified Judicial Information System (EISS) spanning 2021 through 2026 across 182 courts and 4,567 judges.\n\nWe executed 91,295 binomial statistical tests with Benjamini-Hochberg false-discovery-rate control at q < 0.01. The audit identifies 1,460 RED statistical flags and 1,779 AMBER flags, alongside 62 judge concentration hubs and 47 conflict bridges.\n\nScientific honesty is non-negotiable here. Not every RED flag signals irregularity. Several concentrations stem directly from statutory duty — for example, special intelligence surveillance authorizations assigned exclusively to court presidents or designated judges. Accordingly, the engine strictly separates statutory duties from unexplained statistical priorities.\n\nTwo oversight bodies stand out in the conflict-bridge layer: the Inspectorate to the Supreme Judicial Council shows 12 RED flags, 11 of them unexplained with a peak multiplier of 15.68× above random expectation; the Anti-Corruption Commission shows 12 RED flags, 11 unexplained, peaking at 54.92× above expectation.\n\nTo eliminate methodological error, the findings underwent independent Monte Carlo verification inside Module 76, permanently archived at CERN Zenodo under DOI 10.5281/zenodo.25386538. Re-testing confirmed 300 out of 300 sampled cases with a 0.0 false-positive rate across 10,000 control simulations and 9 out of 9 temporally dispersed replications ruling out accidental batch filings.",
-   "source": "manuscript",
-   "wordCount": "244",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "ch-06": {
-   "id": "ch-06",
-   "markdown": "Numbers in spreadsheets would remain an academic exercise if they never touched human lives. The sixth link connects procurement flows, audit referrals, and judicial statistics to regional health indicators and the national fiscal bill.\n\nAcross the 28-oblast matrix, correlations align starkly: procurement volume tracks judicial RED flags at Spearman ρ = +0.6349 (Pearson r = +0.6511). Procurement volume tracks ADFI prosecutorial referrals at Spearman ρ = +0.5360 (Pearson r = +0.6930). Comparing unexplained judicial RED flags directly against ADFI referrals yields a linear correlation of r = +0.9051. Correlation never proves causation by itself, yet it serves as an unmistakable diagnostic alarm for institutional auditing.\n\nAt the regional social level, Radar 8 evaluates strictly aggregated disability-pension metrics containing zero personal medical records. Silistra oblast ranks 2nd out of 28 regions nationwide with a critical composite score of 72 out of 100 — 150.27 disability pensions per 1,000 residents (3.0 standard deviations above the national mean), representing 41.0 percent of all pensions in the region.\n\nAt the macro-fiscal summit, Eurostat Excessive Deficit Procedure tables show Bulgaria's government debt rising from 22.8 percent of GDP in 2023 and 23.7 percent in 2024 to 29.9 percent of GDP in 2025 alongside a -4.0 percent deficit. Ultimately, every inefficiency inside the pyramid is billed to future generations.",
-   "source": "manuscript",
-   "wordCount": "213",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "ch-07": {
-   "id": "ch-07",
-   "markdown": "When ten independent radar layers are stacked across 1,552 unique companies, the pyramid's core comes into sharp focus. Exactly 110 companies appear in three or more radars simultaneously, and 18 appear across five or more independent layers.\n\nLeading the national ranking is company EIK 130131711, active in 6 out of 10 radars with 757.15 million euros in public awards. Four more companies hit 5 out of 10 radars: EIK 113580690 (946.92 million euros), EIK 175402074 (866.68 million euros), EIK 835009611 (705.84 million euros), and EIK 127001597 (628.42 million euros). At rank 19 stands the nation's largest pharmaceutical distributor, EIK 103267194, active in 4 out of 10 radars with 1.41 billion euros in public procurement.\n\nTo test how this national geometry behaves locally, we applied the exact same deterministic filter across the public registries of Pomorie, Burgas, and Silistra. The Municipality of Pomorie records 413 contracts totaling 88.00 million euros, with 50.20 percent by value awarded to a single bidder. Its number-one contractor is EIK 115345761 (14.89 million euros), belonging to the same corporate group as the national top node. Meanwhile, company EIK 203416917 holds 29 public contracts worth 6.22 million euros, with 77.5 percent — 4.82 million euros — coming directly from the Municipality of Pomorie.\n\nIn healthcare procurement, UMBAL-Burgas (EIK 102274111) records 1,148 contracts worth 62.05 million euros with 51.4 percent single-offer awards and a recent ADFI audit report dated November 16, 2026. Far to the north, MBAL-Silistra (EIK 118501906) records 149 contracts totaling 10.90 million euros with 47.0 percent single-offer awards. Both hospitals share the exact same top two medical suppliers: national super-node EIK 103267194 and company EIK 201090465.\n\nThe regional picture also includes the Registry Agency (EIK 131447880), showing two ADFI reports in October and November 2026 plus one unexplained commercial-court assignment flag at 26.25× above expectation. For complete objectivity, we record the inverse control findings too: flags involving ODMVR-Burgas and the Prosecutor's Office are accurately classified as statutory surveillance duties, eight of twelve civil and commercial judges reviewed carry zero RED flags, and two private media companies (EIK 204080210 and 201509177) show zero public procurement contracts across all 206,907 rows.",
-   "source": "manuscript",
-   "wordCount": "354",
-   "updatedAt": "2026-12-26T12:00:00Z"
-  },
-  "epilogue": {
-   "id": "epilogue",
-   "markdown": "The true epiphany of this volume is not pessimism — it is the exact opposite. A system that can be measured can be repaired.\n\nThe pyramid of opacity survives not because citizens lack a right to know, but because public registries live inside isolated silos. A corporate registration, a civil-law consortium filing, a procurement annex, and a court assignment are never linked in real time. No human eye can scan millions of rows at once, but deterministic software completes the cross-check in milliseconds.\n\nThe remedy fits inside three straightforward engineering standards at near-zero public cost. First: verifiable random functions (VRF) and public Merkle trees for every judicial case assignment inside EISS, so no administrator can reorder a queue without leaving an instant mathematical trace. Second: automated beneficial-ownership verification across corporate and procurement portals at the moment every bid is filed. Third: open-by-default machine-readable APIs for all public audit reports and contract amendments.\n\nOpen data is not the enemy of institutions. It is the strongest shield for honest judges, honest physicians, honest officers, and honest builders. Once daylight becomes automatic and immutable, the pyramid loses the power of its shadow.\n\nExplore the live evidentiary portal anytime at nasvetlo.website, and discover the complete Parallel Reality series — Volume I Architects of Chaos, the free Chronicles: Autophagy of Chaos, Volume II Singularity, and this documentary volume Quantum Entanglement: Epiphany — at parallelrealitybook.com.",
-   "source": "manuscript",
-   "wordCount": "229",
-   "updatedAt": "2026-12-26T12:00:00Z"
+  "manifestoMarkdown": "This book is built to be read at two speeds. The first is fast — it follows a single citizen equipped only with official public records and deterministic code, standing opposite fifteen disconnected state registries. The second is slow and documentary — it hands lawyers, investigative journalists, academic auditors, and European bodies a structured reference manual where every figure can be verified in minutes from its primary source.\n\nThis volume is not a collection of rumors, political commentary, or literary exaggeration. Every value, every company identifier (`EIK`), every audit report code, and every statistical indicator comes directly from publicly accessible state registries of the Republic of Bulgaria and Eurostat: `CAIS EOP`, the Commercial Register, `KPK/KPKONPI`, the National Audit Office (`ERiK`), `EPEP/EISS`, `ADFI`, `KZK`, `VAS`, `DNSK`, `MVR`, `ME`, `IAAA`, `DFZ`, `BABH`, `MF`, `NOI`, and `NSI`.\n\nThe primary datasets are cryptographically sealed in a frozen archive of `27` verified files totaling `23.18 MB` with complete `SHA-256` checksums. The statistical audit of judicial case assignment is independently re-verified and archived at CERN Zenodo under digital object identifier `DOI: 10.5281/zenodo.25386538`.\n\n[[COUNTER: LEGAL PASSPORT & PRESUMPTION OF INNOCENCE || Every individual, state institution, and commercial entity referenced in this volume enjoys the full protection of the constitutional presumption of innocence under Article 31(3) of the Constitution of the Republic of Bulgaria, Article 16 of the Code of Penal Procedure, and Article 6(2) of the European Convention on Human Rights (ECHR). Every statistical outlier, concentration indicator, or cross-registry link represents an objective mathematical fact of public interest under Articles 39–41 of the Constitution, Article 10 ECHR, and Article 147(2) of the Bulgarian Penal Code, not a verdict or an assertion of legal guilt.]]\n\nIn strict compliance with Regulation (EU) 2016/679 (GDPR) and Article 25z of the Bulgarian Personal Data Protection Act, this edition contains zero personal ID numbers, zero national ID card numbers, zero private bank accounts, zero residential addresses, and zero personal telephone numbers. Every named entity or company appears strictly through public registries open to any citizen.\n\nEach of the six core chapters follows a rigid three-layer architecture. Layer I renders the ground-level scene in historical present tense with zero emotional adjectives. Layer II translates complex statistics and network geometry through clear everyday analogies, placing exact numeric seals in parentheses at the end of the sentence. Layer III acts as a notary's appendix — a compact table of verified parameters accompanied by a scannable QR code linking directly to the live evidentiary portal at `nasvetlo.website`.\n\nA state that publishes millions of rows inside unreadable formats relies on human exhaustion. A state where one citizen can lay fifteen registries directly on top of one another in seconds enters a new era of public accountability. The pages ahead present the X-ray of that era.\n\nOnce the facts sit on the same table, the dispute stops being personal. It becomes geometric.",
+  "chapters": {
+    "prologue": {
+      "id": "prologue",
+      "markdown": "[[LAYER: PROLOGUE · THE OBSERVER AND THE FIFTEEN SILOS]]\n\nThe clock reads `02:14`. One screen rests on the desk, split into five open browser windows.\n\nIn the upper-left corner glows the Centralized Automated Information System for Electronic Public Procurement (`CAIS EOP`). In the upper-right sits the Unified Portal for Electronic Justice (`EPEP`). Beneath them lie the Commercial Register, the XML declaration archive of the Anti-Corruption Commission (`KPK`), and the published PDF inspection register of the Public Financial Inspection Agency (`ADFI`).\n\nEvery single one of these datasets carries the exact same official label: public.\n\nIn theory, any citizen may open them, read them, and trace how billions in taxes are allocated and how a judge is assigned to a case. In practice, the registries behave like fifteen locked rooms with zero doors connecting them.\n\nOne registry holds the contract price, yet hides the partner inside an unregistered civil-law consortium (`DZZD`). A second holds the conflict-of-interest declaration, yet buries it inside nested XML schemas that change from year to year. A third lists the inspection report number without linking it to any subsequent docket. A fourth displays a judge's name on a single case, yet never places three million cases inside the same table.\n\nAt the edge of the screen the terminal cursor blinks. The script finishes its first complete sweep and stops on row `1,460`.\n\nYou do not need to crack a safe to reach the truth. Safes belong to the twentieth century. Modern opacity prefers a more elegant shield: noise. Slice one story into ten thousand PDFs, three thousand XML trees, and fifteen incompatible portals without a shared key, and the human eye simply gives up.\n\nInstitutional design does not rely on citizens refusing to ask questions. It relies on nobody possessing the time, patience, and computational discipline to assemble every shard at once.\n\nThe moment you fold those fifteen websites into a single database using one shared anchor — the validated nine-digit `EIK/BULSTAT`, canonical full name, and regional code — the noise stops abruptly. Newspaper headlines do not appear on the monitor. A geometric network does.\n\nTo keep that network unassailable before a court, prosecutor, or international auditor, the first step is not writing a book. The first step is freezing the evidence. Every downloaded dataset receives its cryptographic fingerprint (`SHA-256`). Exactly `27` files totaling `23.18 MB` enter a locked manifest stamped at `2026-12-26T11:02:55Z`.\n\nBehind those twenty-seven files stand fifteen independent state radars. At one edge sits the `EISS` judicial dataset spanning `3,288,453` unique court cases across `182` courts and `4,567` judges (`2021–2026`). At the center sits public procurement with `206,907` contracts and the capital graph of the top `500` companies. At the far edge stand `2,269` `ADFI` audit reports, `265` municipalities, `28` oblasts, `50` central administrations, and the regional aggregates of `TELK Radar No. 8` covering `409,145` disability pensioners.\n\nPicture fifteen transparent plates from an antique anatomy atlas. On the first you see only bone. On the second, only arteries. On the third, only nerves. Inspected alone, each plate looks calm and incomplete. Stack them together over a backlit glass table, and the entire living organism appears — along with every junction where arteries knot into a single node.\n\nIn physics, quantum entanglement describes two particles separated by distance whose states remain mathematically linked. Inside public registries a structural analog appears. When the same commercial entity surfaces simultaneously across five or six independent radars, or when identical regions exhibit synchronous surges across procurement, audit referrals, and judicial concentration flags, isolated coincidence ceases to explain the shape.\n\nOutside, the night is silent. On the screen, six floors of a pyramid lock into place.\n\nFloor one is the circulatory system — the hidden “super-nodes” linking declarations to billions routed through consortia. Floor two is the immune block — the statistical test of “random” case assignment in the courts. Floor three is the silencer — the narrow funnel where hundreds of inspection reports stop short of prosecution. Floor four is the unified organism — the three-layer map of all twenty-eight oblasts. Floor five is the breaking point — where national statistics intersect a real person traveling from Pomorie to Silistra. Floor six is the antidote — the exact moment personal dockets overlap the national matrix.\n\nI open the file for Chapter 1. The light table is on.",
+      "source": "manuscript",
+      "wordCount": 715,
+      "updatedAt": "2026-12-26T14:55:00Z"
+    },
+    "ch-01": {
+      "id": "ch-01",
+      "markdown": "[[LAYER: LAYER I · ON THE GROUND]]\n\nI try to answer one question that should take ten seconds: which company actually executes a major highway contract, and who ultimately stands behind it.\n\nI open the award notice in `CAIS EOP`. Inside the “Contractor” field sits no joint-stock corporation with a charter, board, and audited balance sheet. Four capital letters sit there instead: `DZZD` — an unregistered civil-law consortium.\n\nI copy the label and paste it into the Commercial Register search bar. The screen returns empty. Not because the server is broken, but because a `DZZD` carries no obligation to register in the Commercial Register as a classic company. It holds a `BULSTAT` number, a temporary partnership agreement, and often vanishes from easy view the moment construction concludes.\n\nI switch tabs to the Anti-Corruption Commission (`KPK`) declaration portal. Searching an official's name in a standard browser yields three pages of routine property and bank summaries. Subcontractors and stakes inside unregistered joint ventures sit buried deep inside raw XML files few citizens ever open on a phone.\n\nForty minutes pass between those two searches. Most ordinary readers close the tab after five.\n\nA third window opens `ERiK`, the National Audit Office register of donations to political parties and campaign committees. Once again, every figure lives in isolation. A modest donation sits on one page. A multi-million-euro contract sits on another. Zero lines connect them inside the interface.\n\nAt that exact moment I stop searching manually. I pipe the raw XML trees into a parser and run a cross-join on `EIK`, `BULSTAT`, and canonical full names. Three seconds elapse. A figure appears on the screen that no human eye could spot inside any single state portal.\n\n[[LAYER: LAYER II · THE X-RAY]]\n\nImagine a major city avenue carrying thousands of cars each morning. Standing on one corner, you see isolated vehicles and never learn where they originate or converge. Only when a satellite photographs the entire grid simultaneously do you realize most routes funnel through six intersections.\n\nIn our audit, ten independent radar layers act as that satellite photograph. Machine normalization across every public record indexes exactly `1,552` unique legal entities with validated nine- or thirteen-digit identifiers. The vast majority — `1,198` entities — appear inside just one radar (`1/10`). That represents the healthy background hum of an economy: a firm wins one tender, files one entry, and stops there.\n\nA second ring gathers `244` companies active across two radars (`2/10`). True vascular density begins at level three and above. Exactly `110` legal entities appear simultaneously across three or more independent radars: `71` across three, `21` across four, `17` across five, and exactly one company across six of ten possible layers (`6/10`).\n\nThose one hundred and ten structures form the backbone of the hidden “super-nodes.” Why does multi-radar overlap matter? Because one indicator can always be accidental. Two indicators can happen inside a large industry. When the same entity simultaneously aggregates hundreds of millions through `DZZD` consortia, appears in annex-inflation flags, links to concessions or Phoenix corporate continuity, and holds a high-value EU-funded contract, pure coincidence loses explanatory power rapidly.\n\nAlongside corporate registries, the engine parses the political and donor gateway. Out of `571` audited public officials in `SIGMA 2.0`, exactly `53` trigger a direct “own institution” match — a declared participation, contract, or linked entity intersecting the very institution where the official holds office. Deep parsing of `3,035` raw `KPK` `XML` declarations surfaces `26` additional documented links missed by the primary public aggregator.\n\nEven more revealing is the layer of temporary consortia. Across `338` unregistered civil-law partnerships (`DZZD`), the parser identifies declared links to `76` public officials. Total public procurement routed through those consortia reaches `€1.916 billion`. It is a textbook structural blind spot: the official's name rarely appears on the face of the tender because a multi-layer consortium shell stands between the budget and the declaration.\n\nAdded to that grid are `16` documented chains from the `ERiK` donor registry cross-matched against procurement awards and asset filings. Notable registry overlaps link donor companies to major contracting authorities such as `Kozloduy NPP EAD` (example: `ATOMENERGOREMONT AD`, `EIK 106530686`, `€232.53M` in contracts, `80.40%` single-bid share, active in `5/10` radars), `ALVE KONSULT EOOD` (`€1.67M` in Struma Lot 3.1 consortium), and `AQUACHIM AD` (`€29.04M`). In every instance we record only the verifiable registry intersection without asserting legal culpability.\n\nAcross officials and beneficial owners (`UBO`), the dataset indexes `616` individuals, with `124` surfacing inside two or more independent arrays. Nine municipal officials appear simultaneously across three layers (`HIDDEN_DZZD`, `OWN_INSTITUTION`, `SIGMA_2_0_KPK`) spanning Haskovo, Blagoevgrad, Nedelino, Shumen, Suvorovo, Teteven, Burgas, Veliko Tarnovo, and Plovdiv.\n\nLet us run an anatomical cross-section on Case Study No. 1 — the sole entity in the entire national dataset activating six of ten independent radars (`6/10`): `GBS - INFRASTRUKTURNO STROITELSTVO AD` (`EIK 130131711`).\n\nIts combined measured footprint totals `€757,150,000` (`€757.15M`), with the decisive share — `€625.63M` — moving through `DZZD` consortia rather than standalone contracts. Its primary contracting authority is the Road Infrastructure Agency (`API`). Inside `Forensics 7`, the company carries a flagged annex under contract `00055-2022-0035` (`+€1.50M`). Inside Capital Network `v3.0`, it maps to `ROAD_SECTOR` with concentration score `88`. Inside the judicial-registry layer (`J5_phoenix`), continuity links surface involving beneficial owners. Finally, inside the European radar (`R10_EPPO_EU`), contract `06593-2024-0001` registers `€13.35M` — exceeding the ten-million-euro threshold where the European Public Prosecutor's Office (`EPPO`) exercises priority competence whenever EU funds require scrutiny.\n\nDirectly beside it sit four infrastructure structures activating five of ten radars (`5/10`): `NIVEL STROY EOOD` (`EIK 113580690`, `€946.92M`, annex `+€26.23M`, two EU-funded contracts of `€7.54M` and `€6.29M`), `GLAVBOLGARSTROY INTERNATIONAL AD` (`EIK 175402074`, `€866.68M`, `€863.14M` via `DZZD`, `100.00%` single-bid share in the sampled set), `PATINZHENERINGSTROY-T EAD` (`EIK 835009611`, `€705.84M`, annex `+€27.58M`, Boaza quarry concession), and `AVTOMAGISTRALI - CHERNO MORE AD` (`EIK 127001597`, `€628.42M`, four contracts in a single day, overturned `KZK` ruling).\n\nOutside roads, energy, telecom, and insurance mirror the exact same pattern: `A1 Bulgaria EAD` (`EIK 131468980`, `5/10`, `€298.13M`), `Toplofikatsiya Sofia EAD` (`EIK 831609046`, `5/10`, `89.30%` single-bid), `Sofiyska Voda AD` (`EIK 130175000`, `5/10`, `89.80%` single-bid), and `ZK Lev Ins AD` (`EIK 121130788`, `5/10`). High multi-radar entanglement is not unique to asphalt and concrete; it is a structural signature of concentrated public funds.\n\nClosing floor one reveals a clear geometry: public money does not wander randomly. It flows through a dense vascular web of one hundred and ten persistent nodes. Scale alone is never an offense — large infrastructure demands large capacity. The risk emerges when citizens cannot trace automatically who sits behind the consortium shell and why the exact same entity lights up inside five distinct oversight radars at once.",
+      "source": "manuscript",
+      "wordCount": 1096,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 1",
+        "title": "Hidden Super-Nodes & XML Links",
+        "subtitle": "Layer III · Notary Sample (Top 6 of 110 entities in ≥3 radars)",
+        "methodology": "Deterministic join by validated 9/13-digit EIK across 10 independent radars + parsing of 3,035 KPK XML declarations. Tip of the iceberg (6 rows); full 110-node matrix via QR.",
+        "columns": [
+          "Entity",
+          "EIK",
+          "Source",
+          "Ref. / Indicator",
+          "Observed Value"
+        ],
+        "rows": [
+          [
+            "GBS-INFRASTRUKTURNO STROITELSTVO AD",
+            "130131711",
+            "CAIS / EPPO / F1",
+            "06593-2024-0001 (6/10)",
+            "€757.15M (€625.63M DZZD)"
+          ],
+          [
+            "NIVEL STROY EOOD",
+            "113580690",
+            "CAIS / F1 / EPPO",
+            "00044-2023-0017 (5/10)",
+            "€946.92M (annex +€26.23M)"
+          ],
+          [
+            "GLAVBOLGARSTROY INTERNATIONAL AD",
+            "175402074",
+            "CAIS / KPK / J5",
+            "DZZD 100% 1-bid (5/10)",
+            "€866.68M (€863.14M DZZD)"
+          ],
+          [
+            "PATINZHENERINGSTROY-T EAD",
+            "835009611",
+            "CAIS / F1 / ME",
+            "00044-2023-0016 (5/10)",
+            "€705.84M (annex +€27.58M)"
+          ],
+          [
+            "AVTOMAGISTRALI-CHERNO MORE AD",
+            "127001597",
+            "CAIS / F3 / KZK",
+            "4x/0d + KZK act (5/10)",
+            "€628.42M (€494.06M DZZD)"
+          ],
+          [
+            "ATOMENERGOREMONT AD",
+            "106530686",
+            "CAIS / ERiK / KPK",
+            "80.40% 1-bid (5/10)",
+            "€232.53M (Kozloduy NPP)"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-nasvetlo.svg",
+        "qrTargetUrl": "https://nasvetlo.website/",
+        "qrCaption": "Scan for all 110 super-nodes and 3,035 XML filings live at nasvetlo.website"
+      }
+    },
+    "ch-02": {
+      "id": "ch-02",
+      "markdown": "[[LAYER: LAYER I · ON THE GROUND]]\n\nAnother case-assignment protocol arrives. Date, timestamp accurate to the second, name of the reporting judge, short digital stamp from court software. On paper, everything looks strictly random.\n\nYet one plain question stays pinned in my mind — the same question every citizen asks when facing a state agency in court: if dozens of judges work inside the same courthouse, what are the odds that cases against the exact same defendant keep landing on one single desk?\n\nI decide not to guess. Facing the Registry Agency across a sequence of commercial and administrative proceedings (`CD 491/2026`, `CD 486/2026`, `Adm. Case 2808/2026`), I pull the public metadata of the Unified Judicial Information System (`EISS`).\n\nOne row, ten rows, one hundred rows, one million rows. When the counter finally stops, it reads `3,288,453` unique court cases across `182` Bulgarian courts spanning `2021–2026`. Zero private secrets appear inside — only publicly visible docket numbers, years, courts, parties, and assigned judges.\n\nI open the line for the `Registry Agency` (`EIK 131447880`) inside Sofia City Court, Commercial Division, `2025`. Two numbers stare back across a slash: `7 / 8`.\n\nSeven out of eight cases assigned to one single judge.\n\n[[LAYER: LAYER II · THE X-RAY]]\n\nPicture a twenty-six-sided die resting in your palm. You roll it eight times in a row, and the exact same face lands seven times. Nobody on Earth calls that an ordinary afternoon without checking whether the die carries extra weight on one side.\n\nThe mathematical measure of that exact Sofia City Court cluster for the `Registry Agency` in `2025` is a concentration of `×26.25` above uniform expectation (Benjamini–Hochberg adjusted probability `q = 5.87 × 10⁻⁸`, roughly one chance in seventeen million). Let us state immediately: this number is not a verdict against any individual judge. It is an objective technical trigger for auditing the random-assignment software under Article 9 of the Judicial System Act (`ZSV`).\n\nTo determine whether that cluster was a freak event or a systemic property, we audited the entire pool of `3,288,453` cases (`3,266,212` carrying an assigned reporting judge) covering `182` courts and `4,567` judges. Every court-year-party-judge cell underwent an exact binomial test — `91,295` independent statistical tests in total.\n\nBecause running ninety thousand tests guarantees occasional noise unless controlled rigorously, we applied the Benjamini–Hochberg false discovery rate (`FDR`) correction at `q < 0.01`. The audit flags `1,460` red outliers (`RED`) and `1,779` amber watch rows (`AMBER`), organizing into `62` judicial concentration hubs, `47` conflict bridges linking court parties to public procurement, `21` repeating lawyer-judge pairs, and `213` multi-year recurrences.\n\nTo eliminate any chance of a coding flaw inside our own scripts, Module 76 re-ran verification through `10,000` Monte Carlo null simulations under strictly uniform random assignment. Not a single false positive emerged across ten thousand simulated universes (`FPR = 0.0`). Independent checks confirmed `300 / 300` sampled rows at `q < 0.01`. Among `9` multi-year non-duty judge-party triples, all `9 / 9` showed temporal dispersion across both years, ruling out same-day batch-filing artifacts. The complete package sits frozen at CERN Zenodo (`DOI: 10.5281/zenodo.25386538`).\n\nStill, the strongest finding of this chapter is not the raw count of flags. It is the roster of institutions topping the “conflict bridges” table.\n\nFirst by total red flags stands `Toplofikatsiya Sofia EAD` (`EIK 831609046`) with `35` red flags (`28` unexplained, peaking at `×28.23`). Second sits `A1 Bulgaria EAD` (`EIK 131468980`) with `25` red flags (`15` unexplained, up to `×16.33`). Immediately behind mass utility and telecom litigants appear the state's own watchdog bodies:\n\nThe Anti-Corruption Commission (`KPK`, `EIK 129010997`) records `12` red flags — `11` unexplained — peaking at `×54.92` times random expectation (in Dobrich District, Sofia District, and Veliko Tarnovo District courts). The Inspectorate to the Supreme Judicial Council (`IVSS`, `EIK 175451413`) — the constitutional body tasked with auditing judicial independence itself — likewise records `12` red flags, `11` unexplained, up to `×15.68` times expectation (in Plovdiv District, Sofia District, and Stara Zagora District courts). Even the supreme courts do not sit at zero: the Supreme Court of Cassation (`VKS`) shows `3` red flags (`2` unexplained) across `53,712` cases, while the Supreme Administrative Court (`VAS`) shows `4` red flags (`1` unexplained) across `71,089` cases.\n\nHere scientific discipline matters most. Not every red flag signals irregularity. In surveillance-warrant proceedings brought by `MVR`, `DANS`, or the Prosecution, statutory law assigns cases directly to the court president or designated duty judge under Article 140 `ZSV`. Our engine strictly isolates those entries under label `STATUTORY_ZSRS_DUTY` and removes them from unexplained priorities (`UNEXPLAINED_PRIORITY`).\n\n[[COUNTER: THE COUNTER-PROOF · IMPARTIAL CHECK OF BURGAS JUDGES || To prove the algorithm carries zero bias and seeks zero retribution against individual magistrates, we ran the exact same test on all 12 judges and court presidents who handled the author's personal dockets. The result is unmistakable: eight judges — including the reporting judges on Civil Cases 1526/2026, 1528/2026, 1833/2026, 1857/2026, 1859/2026, Commercial Cases 486/2026 and 491/2026 (ruling in the author's favor via Judgment No. 384/09.12.2026), Administrative Case 2808/2026 (Order No. 11896/14.12.2026), and the Deputy President of VKS — record exactly 0 red flags. Statistical records linked to the presidents of Burgas Regional and District courts (including OD-MVR Burgas 89/124 and DVS-MVR 12/13) carry the label STATUTORY_ZSRS_DUTY under statutory surveillance duties. When the code finds no anomaly, it prints zero.]]\n\nEven after that honest filter, hundreds of unexplained concentrations persist across commercial, civil, and oversight dockets where zero statutory duty exception applies. Faith in a closed software button no longer withstands arithmetic. The only durable shield for the reputation of thousands of honorable judges is making case-assignment randomness mathematically verifiable by every citizen in real time.",
+      "source": "manuscript",
+      "wordCount": 935,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 2",
+        "title": "EISS Binomial Audit & Oversight Bridges",
+        "subtitle": "Layer III · Notary Sample (3,288,453 cases · 182 courts · 91,295 tests)",
+        "methodology": "Exact binomial test with Benjamini–Hochberg FDR at q < 0.01; 10,000 Monte Carlo null runs (FPR = 0.0). Independent archive: CERN Zenodo DOI 10.5281/zenodo.25386538.",
+        "columns": [
+          "Entity",
+          "EIK",
+          "Source",
+          "Ref. / Indicator",
+          "Observed Value"
+        ],
+        "rows": [
+          [
+            "TOPLOFIKATSIYA SOFIA EAD",
+            "831609046",
+            "EISS / CAIS",
+            "35 RED (28 unexpl.)",
+            "Max ×28.23 · €481.13M"
+          ],
+          [
+            "A1 BULGARIA EAD",
+            "131468980",
+            "EISS / CAIS",
+            "25 RED (15 unexpl.)",
+            "Max ×16.33 · €298.13M"
+          ],
+          [
+            "KPK / KPKONPI",
+            "129010997",
+            "EISS / CAIS",
+            "12 RED (11 unexpl.)",
+            "Max ×54.92 · €2.88M"
+          ],
+          [
+            "IVSS (JUDICIAL INSPECTORATE)",
+            "175451413",
+            "EISS / CAIS",
+            "12 RED (11 unexpl.)",
+            "Max ×15.68 · €0.37M"
+          ],
+          [
+            "REGISTRY AGENCY",
+            "131447880",
+            "EISS SCC CD 2025",
+            "7/8 to 1 judge",
+            "×26.25 · q = 5.87e-08"
+          ],
+          [
+            "BURGAS CIVIL/COMM. JUDGES (CONTROL)",
+            "—",
+            "EISS / BOS",
+            "Counter-proof",
+            "0 unexplained RED (8/8 clean)"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-zenodo.svg",
+        "qrTargetUrl": "https://doi.org/10.5281/zenodo.25386538",
+        "qrCaption": "Scan for the independent audit archive at CERN Zenodo (DOI: 10.5281/zenodo.25386538)"
+      }
+    },
+    "ch-03": {
+      "id": "ch-03",
+      "markdown": "[[LAYER: LAYER I · ON THE GROUND]]\n\nI submit a formal report through the Secure Electronic Delivery System (`SSEV`). A green seal flashes across the monitor with date, timestamp, and unique tracking number. Attached sit contract numbers, invoices, and prior audit references.\n\nI wait. Thirty days. Sixty days.\n\nA two-page reply lands in the inbox. Sixteen lines repeat my own submission verbatim. The final three sentences recite the familiar administrative formula: “The file has been forwarded by competence to the relevant authority. Should findings arise, you will be notified.”\n\nBetween filing and prosecution stands a wall of silence. A citizen clutching one tracking number sees only one letter and one referral. They cannot tell whether their file is an odd exception or part of a nationwide funnel.\n\nI close the correspondence folder and open the public inspection register of the Public Financial Inspection Agency (`ADFI`). It lists `2,269` inspection reports. I begin counting how many pass through the narrow door toward the Prosecution.\n\n[[LAYER: LAYER II · THE X-RAY]]\n\nPicture a massive brass machine shaped like a wide funnel. From above pour thousands of official procurement records worth billions of euros. Inside spin dozens of clockwork gears — deadlines, referrals, legal opinions, pending review notes. At the very bottom exits one remarkably narrow pipe.\n\nThat is the exact geometry connecting financial oversight and prosecutorial referrals across our national dataset. Out of `2,269` audited `ADFI` inspection reports tied to contracting authorities spending `€12.15 billion`, the share of reports referred to the Prosecution stands at exactly `12.80%` — just `290` reports. The remaining `1,979` reports (`87.20%`) stay inside administrative circulation, ending in fines or corrective instructions without reaching prosecutors.\n\nThat percentage alone does not assert that every remaining report conceals wrongdoing — many inspections naturally address minor procedural slips. Yet placed beside the `Forensics 7` audit of `206,907` `CAIS EOP` contracts, the scale of structural risk becomes impossible to miss.\n\nAt the top tier, the largest `500` companies capture `€30.00 billion` in direct awards plus another `€11.85 billion` via `DZZD` consortia. Fully `41.30%` of those contracts (`€12.38 billion`) close with exactly one submitted bid — zero price competition at the finish line.\n\nBeneath that headline ratio, the engine illuminates four distinct channels rarely visible inside annual summaries:\n\nChannel one is post-award cost inflation via annexes (Article 116 of the Public Procurement Act, `ZOP`). Across the dataset, `6,178` contracts carry flagged amendments adding `€1.29 billion` above the initially awarded price. Material inflation explains some adjustments; in others, a low bid wins the room while the real price arrives only after signature.\n\nChannel two consists of newly incorporated firms (`Shell` profile indicator). Thirty entities exhibiting minimal startup capital or brief intervals between incorporation and their first major public award accumulate `€770.58 million`.\n\nChannel three is contract splitting just beneath statutory thresholds (Article 21(15) `ZOP`) — commonly called “salami slicing” in audit literature. Even after strictly excluding urgent hospital drug purchases, the scanner flags `1,776` consecutive clusters totaling `€214.34 million`.\n\nChannel four captures bidding rotation rings and restrictive specifications. Graph analysis isolates `430` recurring rotation rings taking turns under identical contracting authorities. Simultaneously, natural-language scanning (`NLP`) flags `661` technical specifications worth `€240.73 million` naming a specific brand or model without the mandatory statutory phrase “or equivalent.”\n\n[[COUNTER: THE COUNTER-PROOF · WHY WE EXCLUDED HOSPITAL PHARMACEUTICALS FROM THRESHOLD SPLITTING || On the initial pass of Module F3, hundreds of hospital medicine orders lit up as high-risk splitting clusters. Manual verification confirmed that life-saving pharmaceuticals and patented therapies often compel hospitals to sign successive short-term agreements for purely medical and market-monopoly reasons. We therefore excluded the entire pharmaceutical sector from this indicator, retaining only the clean 1,776 non-pharma clusters (€214.34M). Honest auditing trims noise rather than inflating numbers.]]\n\nLayered on top sits preliminary contract execution under Article 205 `ZOP`. When appeals run before `KZK` and `VAS` while excavators already dig on site, legal review turns into a late post-mortem. Additionally, `16` corporate chains display “Phoenix” continuity patterns (`79` companies suffering steep activity drops and `8` facing pledges, seizures, or insolvency).\n\nAt the bottom waits the European layer: `302` high-risk EU-funded contracts totaling `€1.58 billion` (within `€1.79 billion` in single-bid EU-funded awards overall). Every euro lost inside this administrative funnel translates into financial-correction exposure ultimately shouldered by the national budget.",
+      "source": "manuscript",
+      "wordCount": 708,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 3",
+        "title": "ADFI → Prosecution Funnel & Forensics 7",
+        "subtitle": "Layer III · Notary Sample (206,907 contracts · 2,269 ADFI reports)",
+        "methodology": "Aggregate audit of CAIS EOP, published ADFI inspection reports, and EU-funded awards (EPPO threshold). Pharma orders excluded from F3 to suppress noise.",
+        "columns": [
+          "Indicator / Channel",
+          "EIK / Code",
+          "Source",
+          "Ref. / Rule",
+          "Observed Value"
+        ],
+        "rows": [
+          [
+            "ADFI reports referred to Prosecution",
+            "DIDx-XX-",
+            "ADFI / CAIS",
+            "290 of 2,269 reports",
+            "12.80% (€12.15B linked)"
+          ],
+          [
+            "Top 500 single-bid concentration",
+            "TOP500",
+            "CAIS EOP",
+            "1 bidder",
+            "41.30% (€12.38B)"
+          ],
+          [
+            "Annex inflation (F1)",
+            "F1_ANNEX",
+            "CAIS EOP",
+            "Art. 116 ZOP (6,178)",
+            "+€1.29B above base"
+          ],
+          [
+            "Newly formed firms (F2)",
+            "F2_SHELL",
+            "CAIS / CR",
+            "30 entities",
+            "€770.58M early volume"
+          ],
+          [
+            "Threshold splitting (F3, non-pharma)",
+            "F3_SALAMI",
+            "CAIS EOP",
+            "Art. 21(15) (1,776)",
+            "€214.34M clustered"
+          ],
+          [
+            "High-risk EU awards (EPPO)",
+            "J6_EU_EPPO",
+            "CAIS / EU",
+            "302 contracts",
+            "€1.58B (1-bid: €1.79B)"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-nasvetlo.svg",
+        "qrTargetUrl": "https://nasvetlo.website/",
+        "qrCaption": "Scan for full Forensics 7 lists (430 rotation rings · 661 NLP specifications)"
+      }
+    },
+    "ch-04": {
+      "id": "ch-04",
+      "markdown": "[[LAYER: LAYER I · ON THE GROUND]]\n\nPomorie. Burgas. Sofia. Three distinct buildings, three distinct rubber stamps, three distinct postal codes.\n\nTraveling with folders between the Black Sea coast and the capital, you initially believe in geography. You assume one obstacle is local, another reflects municipal habit, and a third stems from delay inside a ministry corridor. Distance tricks the mind into treating every building as its own separate island.\n\nUntil you lay the incoming replies side by side across one table.\n\nThen the exact same handwriting emerges across all three cities: prolonged silence following a filing, boilerplate forwarding by competence, and the absence of any machine-readable audit trail showing what actually occurred between two offices.\n\nThe municipal crest changes. The geometry of the system stays identical.\n\nTo test whether this is travel fatigue or a measurable nationwide law, we place all twenty-eight oblasts of the Republic of Bulgaria onto the light table.\n\n[[LAYER: LAYER II · THE X-RAY]]\n\nImagine three transparent maps of Bulgaria stacked precisely on top of each other. On the bottom plate we mark where the largest public procurement budgets (`ZOP`) flow. On the middle plate we place crimson dots where `ADFI` forwards the most audit reports to the Prosecution. On the top plate we mark statistical red flags from judicial case assignment (`EISS`).\n\nIf outliers behaved like isolated “bad apples,” the dots on those three plates would scatter randomly. One oblast would carry high spending and zero flags; another would show modest spending and dozens of referrals.\n\nWhen the glass table illuminates from beneath, the three plates nearly lock onto one another.\n\nBetween procurement volume and `ADFI` referrals to the Prosecution, rank correlation runs strongly positive (`ρ = +0.5360`, linear `r = +0.6930`). Between procurement volume and judicial red flags, correlation climbs even higher (`ρ = +0.6349`, linear `r = +0.6511`). Comparing unexplained judicial concentration flags directly against `ADFI` prosecutorial referrals across all twenty-eight oblasts yields an astonishing linear correlation of `r = +0.9051` (all red flags: `r = +0.9070`).\n\nTranslated into everyday language, a figure above `+0.90` indicates near-mirror geographic proportion. Correlation alone never proves causation and naturally reflects urban economic scale. Yet it undeniably shows that public spending, audit referrals, and judicial concentration flags inhabit the same shared ecosystem.\n\nThe matrix covers `28` of `28` oblasts and all `265` municipalities in Bulgaria, totaling `€12.44 billion` in municipal contracts. Leading the composite multi-radar rank stand Pleven (`89.5`), Plovdiv (`86.0`), Sofia-city (`85.0`), Vratsa (`77.5`), and Sofia-oblast (`76.0`). Next follow Blagoevgrad (`72.0`), Varna (`67.5`, carrying `45.93%` single-bid share), Pazardzhik (`66.5`), Veliko Tarnovo (`64.0`), and Burgas (`63.0`, `€1.02B` in procurement and `30` `ADFI` referrals). Silistra ranks fourteenth overall (`55.5`) while carrying the nation's highest social-board risk score (`72.0`).\n\nAlongside municipalities sits the central tier: `50` state administrations, with `15` designated priority “black-box” bodies exhibiting low public open-access scores (`Open Access Score`). Top four include `Kozloduy NPP EAD` (`EIK 106513772`, `€1.37B`, Open Access `6/100`), `Bulgartransgaz EAD` (`EIK 175203478`, `€1.41B`, `14/100`), the Electricity System Operator (`EIK 175201304`, `€880.36M`, `6/100`), and National Railway Infrastructure Company (`EIK 130823243`, `€1.36B`, `16/100`). Eleventh stands the Road Infrastructure Agency (`€6.17B`), twelfth the top four municipalities (`€2.62B`), and fifteenth the Ministry of Justice (`EIK 000695349`, `€598.70M`).\n\n[[COUNTER: THE COUNTER-PROOF · WHY WE SEPARATED SOFIA-CITY FROM SOFIA-OBLAST || Automated scripts in many public reports merge the capital city with its twenty-two surrounding municipalities under one vague “Sofia” label, distorting every regional rank and correlation. Our matrix strictly follows the NSI/NUTS-3 separation: Sofia-city remains a standalone oblast with 1 municipality (€1.21B, 95 ADFI referrals, 733 RED flags), while Sofia-oblast holds its 22 municipalities (€719.50M, 19 referrals, 13 RED flags). Out of 410 archival ADFI regional reports, exactly 408 map cleanly — including 290/290 (100%) of all prosecutorial referrals.]]\n\nAnchored above this internal map sits the national fiscal bill tracked by Eurostat (`EDP`). Between `2022` and `2025`, Bulgaria's general government gross debt (`S.13`) rose from `22.4%` (`2023`: `22.8%`, `2024`: `23.7%`) to `29.9%` of GDP in `2025`, alongside a `-4.0%` budget deficit (`B.9`). Every opaque tender and delayed inspection settles not inside a press release, but inside public debt.",
+      "source": "manuscript",
+      "wordCount": 676,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 4",
+        "title": "28-Oblast Matrix & Eurostat EDP",
+        "subtitle": "Layer III · Notary Sample (265 municipalities · Sofia-city ≠ Sofia-oblast)",
+        "methodology": "NSI/NUTS-3 separation (28/28 oblasts, 265/265 municipalities). 408/410 regional ADFI reports mapped (290/290 to Prosecution). Eurostat EDP (2020–2025).",
+        "columns": [
+          "Oblast / Metric",
+          "Mun.",
+          "ZOP Vol.",
+          "ADFI / EISS",
+          "Composite / Value"
+        ],
+        "rows": [
+          [
+            "Pleven",
+            "11",
+            "€420.39M",
+            "17 PRB / 21 RED (4)",
+            "Rank #1 · 89.5"
+          ],
+          [
+            "Plovdiv",
+            "18",
+            "€1.19B",
+            "13 PRB / 173 RED (29)",
+            "Rank #2 · 86.0"
+          ],
+          [
+            "Sofia-city (separated)",
+            "1",
+            "€1.21B",
+            "95 PRB / 733 RED (238)",
+            "Rank #3 · 85.0"
+          ],
+          [
+            "Sofia-oblast (separated)",
+            "22",
+            "€719.50M",
+            "19 PRB / 13 RED (1)",
+            "Rank #5 · 76.0"
+          ],
+          [
+            "Burgas",
+            "13",
+            "€1.02B",
+            "30 PRB / 52 RED (0)",
+            "Rank #10 · 63.0"
+          ],
+          [
+            "Silistra",
+            "7",
+            "€217.71M",
+            "11 PRB / 13 RED (0)",
+            "TELK risk 72.0 · 55.5"
+          ],
+          [
+            "Corr. Unexpl. RED ↔ ADFI",
+            "28",
+            "Pearson r",
+            "Spearman ρ ZOP↔RED +0.635",
+            "r = +0.9051"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-nasvetlo.svg",
+        "qrTargetUrl": "https://nasvetlo.website/",
+        "qrCaption": "Scan for the interactive 28-oblast map and 50 administrations at nasvetlo.website"
+      }
+    },
+    "ch-05": {
+      "id": "ch-05",
+      "markdown": "[[LAYER: LAYER I · ON THE GROUND]]\n\nI open the official electronic notification stamped `NRN 262874064398`. One brief line displays the result of automated scheduling.\n\nThe Territorial Expert Medical Commission (`TELK`) hearing assessing permanent reduction in working capacity is scheduled for `18.01.2027`. Not in Burgas. Not in Sliven. Not in Yambol. Not in Varna.\n\nIt is assigned to `MBAL-SILISTRA AD`, Commission No. `1911`.\n\nI open the map. Driving distance from Pomorie to Silistra stretches over two hundred and sixty kilometers northeast across mountain passes in mid-January.\n\nBehind that cold filing number lies documented medical reality: severe vascular trauma followed by massive blood loss (`10 units of blood`, hemoglobin dropping to `71 g/L`, hospital record `IZ 16844`, forensic report `SME 204/2024`) and permanent complete radial-nerve palsy (`n. radialis`, “wrist drop”) with certified `70%` reduced working capacity (ICD codes `G56.3`, `S45.9`, `I73.9`, `L02.4`).\n\nThe notice does not ask how a citizen recovering from severe neurovascular arm trauma travels across winter passes to a Danube border town. I ask the only logical question: why Silistra?\n\nI open the national `NOI` and `NSI` aggregate tables and calculate disability-pension density across all twenty-eight oblasts. Sixty seconds later, the cursor stops on row two from the top.\n\n[[LAYER: LAYER II · THE X-RAY]]\n\nNatural public-health statistics resemble a classic bell curve. Most oblasts cluster tightly near the national average. Only a handful drift slightly left or right. When one data point slides three full standard deviations away from the mean (`+3.0σ`), it leaves normal territory and enters the zone reached by random noise roughly once in several hundred observations.\n\nTo examine the national picture without touching a single personal medical chart, we built `TELK Radar No. 8` strictly upon `2025` oblast aggregates (`409,145` disability pensioners, national share `23.38%` of all pensions).\n\nInside that national ranking, Silistra Oblast sits **second out of twenty-eight oblasts (`#2/28`, status `CRITICAL`, composite risk score `72/100`)**.\n\nThe numbers remain calm and exact: Silistra records `13,880` disability pensioners — `150.27` per `1,000` residents, an outlier measuring `+3.0σ` above the national benchmark. Disability pensions account for `41.0%` of all pensions in the oblast, while newly certified “personal assistance” determinations reach `61.4` per `10,000` residents.\n\nAgain precision matters: aggregate regional data never indicts individual patients or doctors in Silistra. Demographics, aging populations, and local socioeconomic conditions all shape morbidity rates. Yet that exact convergence — an extreme national statistical outlier paired with centralized cross-country referral of a coastal citizen into that same commission — demonstrates why algorithmic assignment transparency serves vital public interest.\n\nAdding one more public procurement layer compares hospital contracts at `UMBAL-Burgas AD` (`EIK 102274111`) and `MBAL-Silistra AD` (`EIK 118501906`). Burgas records `1,148` awards totaling `€62.05M` (`51.4%` single-bid). Silistra records `149` awards totaling `€10.90M` (`47.0%` single-bid). Both hospitals share the exact same top two suppliers: national pharmaceutical hub `SOPHARMA TRADING AD` (`EIK 103267194`, `4/10` radars, `€1.41B` national volume) and `EIK 201090465`.\n\nThat overlap reflects market concentration inside Bulgaria's pharmaceutical supply chain rather than wrongdoing by itself. Still, it illustrates how compact and tightly wired the infrastructure governing citizen health decisions really is.\n\nOn `14.12.2026`, I submit a formal written motion to the Ministry of Health, `NELK`, and `RZI` requesting recusal and reassignment based on objective documentary grounds. Simultaneously, the parallel social-assistance proceeding before `DSP-Pomorie` (`0204-94D-00-2474`) completes execution via `SSEV 28051618` on `16.12.2026`.\n\nThe compass needle still points northeast. Only this time, the citizen does not travel empty-handed — he carries the entire national map.",
+      "source": "manuscript",
+      "wordCount": 569,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 5",
+        "title": "TELK Radar No. 8 & Hospital Profile",
+        "subtitle": "Layer III · Notary Sample (2025 oblast aggregates · 0 personal medical data)",
+        "methodology": "Public NOI/NSI statistics (409,145 disability pensioners, 23.38% mean share). Real medical baseline: vascular trauma, 70% reduced capacity (G56.3, S45.9, I73.9, L02.4).",
+        "columns": [
+          "Entity / Oblast",
+          "EIK / Code",
+          "Source",
+          "Ref. / Date",
+          "Observed Value"
+        ],
+        "rows": [
+          [
+            "Silistra Oblast (TELK Radar 8)",
+            "BG325",
+            "NOI / NSI (2025)",
+            "Rank #2 / 28 (CRITICAL)",
+            "150.27 / 1,000 (+3.0σ) · 41.0%"
+          ],
+          [
+            "TELK MBAL-Silistra (Comm. 1911)",
+            "118501906",
+            "NELK / IS",
+            "NRN 262874064398",
+            "Hearing: 18.01.2027"
+          ],
+          [
+            "MBAL-Silistra AD (ZOP)",
+            "118501906",
+            "CAIS EOP",
+            "149 contracts",
+            "€10.90M (47.0% 1-bid)"
+          ],
+          [
+            "UMBAL-Burgas AD (ZOP)",
+            "102274111",
+            "CAIS EOP",
+            "1,148 contracts",
+            "€62.05M (51.4% 1-bid)"
+          ],
+          [
+            "Shared Supplier No. 1",
+            "103267194",
+            "CAIS EOP",
+            "4/10 radars",
+            "€1.41B national vol."
+          ],
+          [
+            "Recusal Motion (MoH / NELK / RZI)",
+            "—",
+            "SSEV",
+            "14.12.2026",
+            "Pending reassignment"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-nasvetlo.svg",
+        "qrTargetUrl": "https://nasvetlo.website/",
+        "qrCaption": "Scan for the full 28-oblast TELK Radar No. 8 dataset at nasvetlo.website"
+      }
+    },
+    "ch-06": {
+      "id": "ch-06",
+      "markdown": "[[LAYER: LAYER I · ON THE GROUND]]\n\nSix active court proceedings. Dozens of `SSEV` delivery receipts. Three hundred thousand characters of rulings, orders, notices, and certificates of service.\n\nIn the classic script, institutional friction relies on one quiet equation: time exhausts an individual faster than it exhausts a bureaucracy. One citizen works alone, respects seven-day and fourteen-day deadlines, and stands opposite entire legal departments.\n\nAcross the December table in Pomorie lie folders spanning `2023` through `2026`. Beside them glows a laptop displaying the frozen evidentiary array. I press one key to overlay every defendant and oversight body from my personal dockets directly onto all fifteen national radars.\n\nHalf a second later, the screens light up in one synchronized color.\n\n[[LAYER: LAYER II · THE X-RAY]]\n\nWhen someone narrates only their own ordeal, critics easily label it subjective. When their real court dockets and official tracking numbers overlay `1 : 1` onto independent public state registries, personal history converts into a controlled field experiment.\n\nFirst intersection: the **Registry Agency** (`EIK 131447880`), defendant across `CD 491/2026`, `CD 486/2026`, and `Adm. Case 2808/2026`. Inside the national matrix that exact agency surfaces simultaneously in `EISS` (`7/8` cases assigned to one judge in Sofia City Court, `×26.25`, `q = 5.87 × 10⁻⁸`) and inside two fresh `ADFI` reports coded `DID1-SF-47-[8]` (`26.10.2026` and `23.11.2026`).\n\nSecond intersection: **`UMBAL-Burgas AD`** (`EIK 102274111`), defendant in Civil Case `1857/2026` (`IZ 16844`, forensic report `SME 204/2024`, `IAMN` filing `96-00-1361`, `SSEV 28138435`). Inside the national `ADFI` dataset (`sigma3_judicial_6.json`, Module `J2`) appears fresh inspection report `DID6-BS-43-[1]` dated `16.11.2026` (Art. 5(2) `ZDFI`) covering a contracting authority holding `€62.05M` in procurement.\n\nThird intersection: **Pomorie Municipality** (`EIK 000057179`). National records count `413` contracts totaling `€88.00M`, with exactly `50.20%` awarded on a single bid. Judicial radar `J4` logs `VAS Adm. Case 8003/2026` (`Judgment No. 10904 / 02.11.2026`), while `Forensics 7` (`F2`) flags newly formed `Chistota Pomorie EOOD` (`EIK 207002778`) — `119` days from incorporation to first contract, `€4.92M`, `100%` single-bid (`shellScore: 60`). Local awards also feature `EIK 115345761` (`€14.89M`) and `METASTROY` (`EIK 203416917`, `77.5%` of its public revenue — `€4.82M` of `€6.22M` — originating directly from Pomorie Municipality).\n\nFourth and fifth intersections hit the very oversight agencies seized with formal filings: **`KPK`** (`EIK 129010997` — filings `S-9-1/17.11`, `S-9-7/04.12`, `6562/2026`, `SSEV 28112290`) and **`IVSS`** (`EIK 175451413` — `Z-26-1199`, `Z-26-1235`). As Chapter 2 documented, both agencies register `12` red flags (`11` unexplained) inside the national `EISS` audit.\n\nAnd precisely here arrives the turning point. Once a citizen argues not through anger but through exact docket stamps, court rulings, and audited tables, the law begins moving back onto their side. December `2026` records a clear sequence of verifiable legal victories:\n\nIn **`CD 491/2026`**, Burgas District Court issues **Judgment No. `384 / 09.12.2026`**, ordering registration of “AETERNA TECHNOLOGIES” EOOD (electronic petition `In. No. 29101 / 22.12.2026`). In **`Adm. Case 2808/2026`**, the court grants **Order No. `11896 / 14.12.2026`**, waiving state fees for cassation appeal before `VAS`. In **`Civil Case 1859/2026`** (vs `OD-MVR Burgas`, `EIK 129009664`), **Order No. `3425`** grants full fee exemption. In **`Civil Case 1833/2026`** (vs `PRB`, `EIK 000695074`), an open hearing is set for **`21.01.2027` at `09:00`**. On `23.12.2026`, the Personal Data Protection Commission (`KZLD`) initiates formal proceedings in **`PPN-01-3449/2026`**.\n\nSimultaneously, the national `EISS` and procurement audit submitted via `SSEV 27430848 / 25.11.2026` sits formally docketed at the Council of Ministers under **`In. No. 20.D-72 / 26.11.2026`**. European proposal **`AETERNA-SCW` (`101354145`, €20M)** and official delivery certificates (`25.12.2026`) carry the same modernization thesis onto the European stage.\n\n[[COUNTER: THE COUNTER-PROOF · PRIVATE MEDIA DEFENDANTS CARRY 0 PROCUREMENT CONTRACTS || Two active civil claims under Art. 45/49 ZZD target private media publishers: Civil Case 1526/2026 (BLITZ, EIK 204080210) and Civil Case 1527/2026 (MEDIATOR 2015 / FLAGMAN, EIK 203365903 / 201509177). Cross-checking all 206,907 public procurement contracts (Forensics 7) and judicial radars J1–J6 yields exactly 0 direct contracts for both entities. Methodological honesty demands writing that plainly: those disputes belong to private reputation law, outside the state-contract matrix.]]\n\nEvery dispute that once looked like an unequal match between one person and a faceless building now carries a mathematical archive, official filing stamps, and verifiable court victories.",
+      "source": "manuscript",
+      "wordCount": 680,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 6",
+        "title": "1:1 Overlay — Personal Cases × Radars",
+        "subtitle": "Layer III · Notary Sample (Official numbers · 0 GDPR personal data)",
+        "methodology": "Strictly exact EIK and official docket matches. Private media defendants (Civil 1526, 1527) are noted with 0 procurement contracts.",
+        "columns": [
+          "Entity / Docket",
+          "EIK",
+          "Source",
+          "Ref. / Ruling",
+          "Observed Value"
+        ],
+        "rows": [
+          [
+            "CD 491/2026 (Registry Agency)",
+            "131447880",
+            "BOS / ADFI",
+            "Judg. 384/09.12.2026",
+            "VICTORY · DID1-SF-47-[8] (×2)"
+          ],
+          [
+            "Adm. Case 2808/2026 (RA → VAS)",
+            "131447880",
+            "AS-Burgas",
+            "Order 11896/14.12.2026",
+            "Fee waived for VAS"
+          ],
+          [
+            "Civil 1857/2026 (UMBAL-Burgas)",
+            "102274111",
+            "BOS / ADFI",
+            "DID6-BS-43-[1]/16.11.2026",
+            "€62.05M · IAMN 96-00-1361"
+          ],
+          [
+            "Pomorie Mun. / Chistota",
+            "000057179",
+            "CAIS / VAS",
+            "VAS 8003/2026 · 207002778",
+            "€88.00M · 50.2% (Chistota 100%)"
+          ],
+          [
+            "Civil 1833/2026 (PRB) & 1859",
+            "000695074",
+            "BOS / SSEV",
+            "Order 3425 · 21.01.2027",
+            "Fee waived · 129009664"
+          ],
+          [
+            "KZLD & Council of Ministers",
+            "—",
+            "KZLD / CoM",
+            "PPN-01-3449 · CoM 20.D-72",
+            "Proceeding opened (23.12.2026)"
+          ],
+          [
+            "BLITZ / MEDIATOR 2015 (Control)",
+            "204080210",
+            "CAIS EOP",
+            "Civil 1526 / 1527",
+            "0 ZOP contracts (private law)"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-nasvetlo.svg",
+        "qrTargetUrl": "https://nasvetlo.website/",
+        "qrCaption": "Scan to verify live at nasvetlo.website (Art. 10 ECHR · Art. 147(2) Penal Code)"
+      }
+    },
+    "epilogue": {
+      "id": "epilogue",
+      "markdown": "[[LAYER: EPILOGUE · THE CITIZEN WITH THE X-RAY]]\n\nEvery closed system rests on one ancient, quiet illusion: persuading the lone citizen that their ordeal belongs strictly to them.\n\nReceive a puzzling rejection at a counter, and you assume bad luck. Watch a file bounce between neighboring streets for months, and you assume clerical drift. Receive a winter commission notice two hundred and sixty kilometers away, and you assume fate. Isolation is opacity's cheapest, most reliable ally.\n\nThat illusion vanishes the instant the datasets assemble in one place.\n\nThis volume was never written to cultivate cynicism. On the contrary, it was written out of respect for the rule of law and for the thousands of honorable judges, doctors, police officers, inspectors, and entrepreneurs who pay the daily cost of broken rules. Any system that can be measured can be repaired.\n\nRepair demands no new ministries, no bloated strategies, and no hundred-page white papers. It fits inside three straightforward engineering standards achievable rapidly at minimal public cost:\n\nFirst: **cryptographically verifiable randomness (`VRF`) paired with public Merkle trees** for every court assignment in `EISS` and every medical board rotation in `TELK`. No administrator could alter an input without leaving an immediate, publicly visible mathematical proof.\n\nSecond: **automated real-time beneficial-ownership cross-validation across `EIK`, `ZMIP`, and `DZZD`** at the instant every tender is filed in `CAIS EOP`, triggering instant alerts whenever records overlap `KPK` asset declarations.\n\nThird: **open-by-default machine-readable APIs** covering every `ADFI` audit report, `KZK` decision, `VAS` ruling, and public register. When records publish in structured formats instead of locked scans, civic oversight gains its own X-ray.\n\nOpen data never threatens healthy institutions — it serves as their strongest armor. When light turns automatic and indelible, fear switches sides. The citizen no longer pleads for mercy before a closed counter. They simply turn the screen around.\n\nThe live evidentiary array stays open at `nasvetlo.website`. The full “Parallel Reality” series awaits at `parallelrealitybook.com`.",
+      "source": "manuscript",
+      "wordCount": 317,
+      "updatedAt": "2026-12-26T14:55:00Z"
+    },
+    "appendix": {
+      "id": "appendix",
+      "markdown": "[[LAYER: APPENDIX · 5-MINUTE INDEPENDENT VERIFICATION PROTOCOL]]\n\nTake zero figures inside this book on faith. This protocol enables any prosecutor, judge, investigative journalist, scholar, or citizen to verify key findings independently in under five minutes using only a standard browser and official public portals.\n\nStep 1 — Inspect the CERN Zenodo Archive (`60` seconds). Open `https://doi.org/10.5281/zenodo.25386538` (or scan the QR code in Dossier No. 2). Review metadata and verify `SHA-256` checksums covering the `3,288,453`-case audit and the independently re-verified `1,118,765`-case replication (`300/300` confirmed rows at `q < 0.01`, `0.0` false-positive rate across `10,000` Monte Carlo null simulations).\n\nStep 2 — Verify Procurement & `DZZD` Records in `CAIS EOP` (`60` seconds). Paste any listed `EIK` (`130131711`, `113580690`, `175402074`, `835009611`, `127001597`, or contracting authorities `000057179` and `102274111`) into `app.eop.bg`. Compare base values against Art. 116 `ZOP` annexes (`00055-2022-0035`, `00044-2023-0017`, `00044-2023-0016`, `06593-2024-0001`).\n\nStep 3 — Check `ADFI` Inspection Reports (`60` seconds). Open the published inspection register on the `ADFI` portal. Look up `DID6-BS-43-[1]` (`UMBAL-Burgas`, `16.11.2026`) and `DID1-SF-47-[8]` (`Registry Agency`, `26.10.2026` and `23.11.2026`). Regional directorate codes map `408 / 410` reports cleanly, including `290 / 290` prosecutorial referrals.\n\nStep 4 — Check `EPEP / EISS` Judicial Records (`60` seconds). Query `ecase.justice.bg` for cited proceedings (`CD 491/2026`, `Adm. Case 2808/2026`, `Civil 1833/2026`, `Civil 1857/2026`, `Civil 1859/2026`, and `VAS 8003/2026`). Always separate statutory surveillance-duty entries (`STATUTORY_ZSRS_DUTY`) from unexplained priority concentrations (`UNEXPLAINED_PRIORITY`).\n\nStep 5 — Explore Live Radars at `nasvetlo.website` (`60` seconds). Navigate to `https://nasvetlo.website/`, select any oblast, municipality, or radar layer, and trace connections linking filings, tenders, concessions, audits, and judicial statistics.\n\n[[LAYER: APPENDIX · GOLDEN DICTIONARY OF AUDIT PHRASING]]\n\nEvery sentence in this volume obeys a strict legal filter aligned with Article 10 ECHR and Article 147(2) of the Bulgarian Penal Code. When citing these findings publicly, we recommend using exclusively verifiable audit formulations:\n\nUse **“unexplained statistical concentration at `q < 0.01`”** for judicial assignment anomalies. Use **“high-risk indicator under the audit methodology”** for procurement patterns. Use **“declared consortium affiliation via `DZZD` from XML records”** for filing overlaps. Use **“share of referred reports: `12.8%` (`290` of `2,269` `ADFI` reports)”** for oversight funnels. Use **“statistical deviation of `+3.0σ` (`41%` share of regional pensions)”** for disability-board aggregates.\n\n[[LAYER: APPENDIX · INDEX OF KEY IDENTIFIERS & FROZEN ARCHIVE]]\n\nThe frozen package `00_SNAPSHOT_NASVETLO_DATA/SHA256_PROVENANCE_MANIFEST.json` stores `27` cryptographically sealed files (`23.18 MB`), anchored by `nasvetlo_eiss_audit.json` (`3,288,453` cases), `sigma3_forensics_7.json` (`206,907` contracts), `nasvetlo_firmi_index.json` (Top 500 contractors), `nasvetlo_network_graph.json` (`549` nodes, `604` edges, `€38.16B`), `nasvetlo_dariteli_vlast.json` (`571` officials, `16` `ERiK` chains), `deep_links.json` (`3,035` XML filings), `nasvetlo_adfi_prosecutor.json` (`2,269` reports), `sigma3_judicial_6.json` (`302` EU awards), `nasvetlo_obshtini_index.json` (`265` municipalities), `nasvetlo_50_admins.json` (`50` administrations), `nasvetlo_telk_radar.json` (`409,145` pensioners), `nasvetlo_fiscal_edp.json` (Eurostat debt `2020–2025`), plus computed matrices `cross_radar_entanglement_master.json`, `super_nodes_companies.csv`, and `oblast_28_composite_matrix.csv`.\n\nQuick-reference `EIK` index for independent verification: `130131711` (GBS-Infrastrukturno Stroitelstvo AD), `113580690` (Nivel Stroy EOOD), `175402074` (Glavbolgarstroy International AD), `835009611` (Patinzheneringstroy-T EAD), `127001597` (Avtomagistrali-Cherno More AD), `123682269` (Trace Group Hold AD), `113570147` (Electrohold Trade EAD), `103029862` (Hydrostroy AD), `131468980` (A1 Bulgaria EAD), `106530686` (Atomenergoremont AD), `103267194` (Sopharma Trading AD), `831609046` (Toplofikatsiya Sofia EAD), `130175000` (Sofiyska Voda AD), `121130788` (ZK Lev Ins AD), `129010997` (KPK), `175451413` (IVSS), `131447880` (Registry Agency), `000695074` (PRB), `129009664` (OD-MVR Burgas), `102274111` (UMBAL-Burgas AD), `118501906` (MBAL-Silistra AD), `000057179` (Pomorie Municipality), `207002778` (Chistota Pomorie EOOD), and `203416917` (Metastroy).",
+      "source": "manuscript",
+      "wordCount": 522,
+      "updatedAt": "2026-12-26T14:55:00Z",
+      "dossier": {
+        "dossierNumber": "DOSSIER NO. 7",
+        "title": "Protocol Index of the Frozen Archive",
+        "subtitle": "Layer III · 5-Minute Verification · 27 SHA-256 files (23.18 MB)",
+        "methodology": "Every file in 00_SNAPSHOT_NASVETLO_DATA/ carries a SHA-256 digest and can be cross-checked independently against official state portals.",
+        "columns": [
+          "Step / Portal",
+          "Resource",
+          "Scope",
+          "Time",
+          "URL / Identifier"
+        ],
+        "rows": [
+          [
+            "1. CERN Zenodo",
+            "M76 EISS archive",
+            "1.12M / 3.29M cases",
+            "60 sec.",
+            "10.5281/zenodo.25386538"
+          ],
+          [
+            "2. CAIS EOP",
+            "Public tenders",
+            "206,907 contracts",
+            "60 sec.",
+            "app.eop.bg (EIK lookup)"
+          ],
+          [
+            "3. ADFI",
+            "Audit reports",
+            "2,269 reports (290 PRB)",
+            "60 sec.",
+            "DID6-BS-43-[1] / DID1-SF-47-[8]"
+          ],
+          [
+            "4. EPEP / EISS",
+            "Court filings",
+            "182 courts",
+            "60 sec.",
+            "ecase.justice.bg"
+          ],
+          [
+            "5. Nasvetlo",
+            "Live radars",
+            "15+ interactive layers",
+            "60 sec.",
+            "https://nasvetlo.website/"
+          ],
+          [
+            "6. The Series",
+            "All 4 volumes",
+            "BG / EN 3D reader",
+            "—",
+            "https://parallelrealitybook.com/"
+          ]
+        ],
+        "qrImageUrl": "./assets/prozrenie/qr/qr-series.svg",
+        "qrTargetUrl": "https://parallelrealitybook.com/",
+        "qrCaption": "Scan for the full Parallel Reality series at parallelrealitybook.com"
+      }
+    }
   }
- }
 }
