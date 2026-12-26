@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#04060d" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./hub-assets/pwa-icon-192.png" />
+  <title>ПАРАЛЕЛНА РЕАЛНОСТ · ПИРАМИДА (4 КНИГИ) — Предварителен преглед</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --void: #04060d;
+      --gold: #d4a84f;
+      --gold-light: #f5dfa4;
+      --crimson: #b4232c;
+      --ivory: #f4efe6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      background: var(--void);
+      color: var(--ivory);
+      font-family: 'Lora', Georgia, serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .cosmos-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #1c0c12 0%, #04060d 72%);
+    }
+    .singularity-bg-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.72;
+      transform: scale(1.04);
+    }
+    .cosmos-vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 78% 72% at 50% 48%, rgba(4,6,13,0.12) 0%, rgba(4,6,13,0.52) 68%, rgba(3,5,10,0.88) 100%);
+      pointer-events: none;
+    }
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: max(10px, env(safe-area-inset-top)) 16px 8px;
+      background: linear-gradient(180deg, rgba(4,6,13,0.88), transparent);
+    }
+    .badge-staging {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(180,35,44,0.28);
+      border: 1px solid rgba(180,35,44,0.65);
+      color: #ffd9dc;
+    }
+    .controls-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .pill-group {
+      display: inline-flex;
+      padding: 2px;
+      border-radius: 999px;
+      background: rgba(8,12,24,0.86);
+      border: 1px solid rgba(212,168,79,0.38);
+      backdrop-filter: blur(8px);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9.5px;
+    }
+    .pill-btn {
+      border: 0;
+      background: transparent;
+      color: rgba(244,239,230,0.72);
+      padding: 4px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-family: inherit;
+      font-size: inherit;
+      white-space: nowrap;
+    }
+    .pill-btn.active {
+      background: var(--gold);
+      color: #070a12;
+      font-weight: 600;
+    }
+    .stage {
+      position: relative;
+      z-index: 10;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 68px 16px 52px;
+      perspective: 1600px;
+    }
+    .title-img {
+      width: min(86vw, 520px);
+      height: auto;
+      filter: drop-shadow(0 0 18px rgba(245,142,40,0.45));
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: clamp(9px, 1vw, 11px);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      opacity: 0.88;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    /* PYRAMID LAYOUT */
+    .pyramid-shell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      width: 100%;
+      max-width: 1180px;
+    }
+    .pyramid-lines {
+      position: absolute;
+      inset: -10px;
+      width: calc(100% + 20px);
+      height: calc(100% + 20px);
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.45;
+    }
+    .pyramid-row-apex {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      justify-content: center;
+    }
+    .pyramid-row-base {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: clamp(14px, 3vw, 48px);
+      width: 100%;
+    }
+    .row-mode .pyramid-shell {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-end;
+      gap: clamp(14px, 2.2vw, 30px);
+    }
+    .row-mode .pyramid-lines { display: none; }
+    .row-mode .pyramid-row-base { display: contents; }
+    .row-mode .book-card.apex { width: clamp(130px, 18vw, 220px); }
+    .row-mode .book-card.base { width: clamp(130px, 18vw, 220px); }
+
+    .book-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.42s cubic-bezier(0.22,1,0.36,1);
+      transform-style: preserve-3d;
+    }
+    .book-card.apex {
+      width: clamp(160px, 20vw, 240px);
+    }
+    .book-card.base {
+      width: clamp(102px, 17vw, 210px);
+    }
+    .book-card:hover {
+      transform: translateY(-10px) scale(1.045);
+      z-index: 10;
+    }
+    .cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      border-radius: 5px 12px 12px 5px;
+      overflow: hidden;
+      background: #04060d;
+      border: 1px solid rgba(212,168,79,0.42);
+      box-shadow:
+        -5px 0 18px rgba(0,0,0,0.85),
+        0 26px 65px rgba(0,0,0,0.88),
+        0 0 38px rgba(212,168,79,0.22);
+    }
+    .book-card.apex .cover-wrap {
+      border-color: rgba(245,213,139,0.8);
+      box-shadow:
+        -6px 0 24px rgba(0,0,0,0.92),
+        0 30px 90px rgba(0,0,0,0.94),
+        0 0 64px rgba(232,148,54,0.42);
+    }
+    .cover-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .badge-new {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 6;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #b4232c, #82141c);
+      border: 1px solid rgba(255,214,145,0.65);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 8.5px;
+      letter-spacing: 0.14em;
+      color: #fff6e6;
+      font-weight: 600;
+    }
+    .badge-year {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      z-index: 6;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(6,9,18,0.88);
+      border: 1px solid rgba(212,168,79,0.5);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 8.5px;
+      letter-spacing: 0.14em;
+      color: var(--gold-light);
+    }
+    .card-pill {
+      margin-top: 10px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(8,12,24,0.86);
+      border: 1px solid rgba(212,168,79,0.45);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: clamp(7.5px, 0.88vw, 10px);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      white-space: nowrap;
+      text-align: center;
+    }
+    .book-card.apex .card-pill {
+      background: linear-gradient(135deg, #c89d42 0%, #f0d388 55%, #b88a30 100%);
+      color: #080d1a;
+      border-color: transparent;
+      font-weight: 600;
+      box-shadow: 0 8px 26px rgba(212,168,79,0.42);
+    }
+    .footer {
+      position: fixed;
+      bottom: max(10px, env(safe-area-inset-bottom));
+      left: 0;
+      right: 0;
+      z-index: 20;
+      text-align: center;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.16em;
+      color: rgba(244,239,230,0.58);
+    }
+    .footer a { color: var(--gold-light); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="cosmos-stage" aria-hidden="true">
+    <video class="singularity-bg-video" autoplay loop muted playsinline preload="metadata" poster="./hub-assets/nebula-poster.webp">
+      <source src="./hub-assets/living_quantum_nebula_loop.mp4" type="video/mp4" />
+    </video>
+    <div class="cosmos-vignette"></div>
+  </div>
+
+  <header class="top-bar">
+    <span class="badge-staging">STAGING PREVIEW · GITHUB PAGES</span>
+    <div class="controls-right">
+      <div class="pill-group" role="group" aria-label="Layout mode">
+        <button type="button" class="pill-btn active" id="mode-apex-p3">△ ПРОЗРЕНИЕ НА ВЪРХА</button>
+        <button type="button" class="pill-btn" id="mode-apex-chr">△ ХРОНИКИ НА ВЪРХА</button>
+        <button type="button" class="pill-btn" id="mode-row">▭ 4 В РЕД</button>
+      </div>
+      <div class="pill-group" role="group" aria-label="Cover variant">
+        <button type="button" class="pill-btn active" id="cov-org">ПИРАМИДА I</button>
+        <button type="button" class="pill-btn" id="cov-stn">ПИРАМИДА II</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="stage" id="stage-root">
+    <img class="title-img" src="./hub-assets/title-parallel-reality-bg.webp" alt="ПАРАЛЕЛНА РЕАЛНОСТ" />
+    <p class="subtitle">ПИРАМИДАТА НА ПОРЕДИЦАТА · 4 КНИГИ · 15 ДЪРЖАВНИ РАДАРА</p>
+
+    <div class="pyramid-shell" id="pyramid-shell">
+      <svg class="pyramid-lines" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="goldLine" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f5dfa4" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#b4232c" stop-opacity="0.45" />
+          </linearGradient>
+        </defs>
+        <line x1="500" y1="80" x2="180" y2="560" stroke="url(#goldLine)" stroke-width="1.5" stroke-dasharray="6 6" />
+        <line x1="500" y1="80" x2="500" y2="560" stroke="url(#goldLine)" stroke-width="1.5" stroke-dasharray="4 6" />
+        <line x1="500" y1="80" x2="820" y2="560" stroke="url(#goldLine)" stroke-width="1.5" stroke-dasharray="6 6" />
+        <line x1="160" y1="560" x2="840" y2="560" stroke="rgba(212,168,79,0.45)" stroke-width="1.5" />
+      </svg>
+
+      <div class="pyramid-row-apex" id="row-apex">
+        <a href="./" class="book-card apex" id="card-p3">
+          <div class="cover-wrap">
+            <span class="badge-new">НОВО · КНИГА III</span>
+            <img id="img-p3" class="cover-img" src="./assets/prozrenie/prozrenie-front-organic-2x3.jpg?v=1" alt="Квантово сплитане: Прозрение" />
+          </div>
+          <span class="card-pill">КНИГА III · ПРОЗРЕНИЕ</span>
+        </a>
+      </div>
+
+      <div class="pyramid-row-base" id="row-base">
+        <a href="https://parallelrealitybook.com/chaos/" target="_blank" rel="noopener noreferrer" class="book-card base" id="card-b1">
+          <div class="cover-wrap">
+            <img class="cover-img" src="./hub-assets/book1-front-bg.webp" alt="Архитекти на Хаоса — Том I" />
+          </div>
+          <span class="card-pill">ТОМ I · ХАОС</span>
+        </a>
+
+        <a href="https://parallelrealitybook.com/hroniki/" target="_blank" rel="noopener noreferrer" class="book-card base" id="card-chr">
+          <div class="cover-wrap">
+            <img class="cover-img" src="./hub-assets/hroniki-cover-portal.webp" alt="Хроники: Автофагия на Хаоса" />
+          </div>
+          <span class="card-pill">ХРОНИКИ · БЕЗПЛАТНО</span>
+        </a>
+
+        <a href="https://parallelrealitybook.com/singularity/" target="_blank" rel="noopener noreferrer" class="book-card base" id="card-b2">
+          <div class="cover-wrap">
+            <span class="badge-year">2027</span>
+            <img class="cover-img" src="./hub-assets/book2-front-bg.webp" alt="Сингулярност — Том II" />
+          </div>
+          <span class="card-pill">ТОМ II · 2027</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="./">← ОТВОРИ 3D КНИГА III (ПРОЗРЕНИЕ)</a> ·
+    <a href="https://parallelrealitybook.com/" target="_blank" rel="noopener noreferrer">PARALLELREALITYBOOK.COM</a> ·
+    <a href="https://nasvetlo.website/" target="_blank" rel="noopener noreferrer">NASVETLO.WEBSITE</a>
+  </footer>
+
+  <script>
+    (function () {
+      const stage = document.getElementById('stage-root');
+      const rowApex = document.getElementById('row-apex');
+      const rowBase = document.getElementById('row-base');
+      const cP3 = document.getElementById('card-p3');
+      const cB1 = document.getElementById('card-b1');
+      const cChr = document.getElementById('card-chr');
+      const cB2 = document.getElementById('card-b2');
+
+      function setActive(ids, activeId) {
+        ids.forEach((id) => document.getElementById(id).classList.toggle('active', id === activeId));
+      }
+
+      document.getElementById('mode-apex-p3').onclick = () => {
+        setActive(['mode-apex-p3', 'mode-apex-chr', 'mode-row'], 'mode-apex-p3');
+        stage.classList.remove('row-mode');
+        cP3.className = 'book-card apex';
+        cB1.className = 'book-card base';
+        cChr.className = 'book-card base';
+        cB2.className = 'book-card base';
+        rowApex.appendChild(cP3);
+        rowBase.append(cB1, cChr, cB2);
+      };
+
+      document.getElementById('mode-apex-chr').onclick = () => {
+        setActive(['mode-apex-p3', 'mode-apex-chr', 'mode-row'], 'mode-apex-chr');
+        stage.classList.remove('row-mode');
+        cChr.className = 'book-card apex';
+        cB1.className = 'book-card base';
+        cP3.className = 'book-card base';
+        cB2.className = 'book-card base';
+        rowApex.appendChild(cChr);
+        rowBase.append(cB1, cP3, cB2);
+      };
+
+      document.getElementById('mode-row').onclick = () => {
+        setActive(['mode-apex-p3', 'mode-apex-chr', 'mode-row'], 'mode-row');
+        stage.classList.add('row-mode');
+        [cB1, cChr, cB2, cP3].forEach((c) => (c.className = 'book-card base'));
+        rowApex.appendChild(cB1);
+        rowBase.append(cChr, cB2, cP3);
+      };
+
+      document.getElementById('cov-org').onclick = () => {
+        setActive(['cov-org', 'cov-stn'], 'cov-org');
+        document.getElementById('img-p3').src = './assets/prozrenie/prozrenie-front-organic-2x3.jpg?v=1';
+      };
+
+      document.getElementById('cov-stn').onclick = () => {
+        setActive(['cov-org', 'cov-stn'], 'cov-stn');
+        document.getElementById('img-p3').src = './assets/prozrenie/prozrenie-front-stone-2x3.jpg?v=1';
+      };
+    })();
+  </script>
+</body>
+</html>
